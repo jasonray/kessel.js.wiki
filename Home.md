@@ -16,3 +16,5 @@ Support beanstalkd as a queue, but play with other implementations.
 Choose between each child connecting to queue, vs master connecting to queue and delegating to the child.
 
 Allow for realtime API request to process job, rather than queue.
+
+Add a health check concept
