@@ -1,7 +1,9 @@
 Goal is to play with this and create a job processing framework.
 
 *job*: single item of work
+
 *saga*: set of jobs, processed sequentially
+
 *handler*: registered set of code for processing a single job
 
 Allow for producer to schedule / request a job.
